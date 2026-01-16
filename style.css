@@ -1,0 +1,204 @@
+/* style.css */
+body {
+    font-family: 'Jost', sans-serif;
+    background-color: #f9f9f9; 
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Helper Colors */
+.text-primary-custom { color: #FF5733; }
+.text-warning { color: #ffc107 !important; }
+.bg-dark-overlay {
+    background: rgba(26, 26, 26, 0.7); /* Dark overlay */
+}
+
+/* --- Navbar Styling --- */
+.navbar-brand {
+    letter-spacing: 1px;
+    color: #1a1a1a !important;
+}
+
+.nav-link {
+    color: #1a1a1a !important;
+    font-weight: 600;
+    padding: 10px 15px !important;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover, 
+.nav-link.active {
+    color: #ffc107 !important;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #1a1a1a;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: #1a1a1a;
+    color: #ffc107 !important;
+    border-color: #1a1a1a;
+}
+
+/* --- Page Header (New) --- */
+.page-header {
+    background-image: url('https://html.awaikenthemes.com/autoguru/images/page-header-bg.jpg'); /* Using remote for fidelity */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    padding: 120px 0;
+}
+
+/* Overlay for the header */
+.page-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(24, 24, 24, 0.8); /* Dark overlay */
+    z-index: 1;
+}
+
+.page-header .container {
+    position: relative;
+    z-index: 2; /* Text on top of overlay */
+}
+
+.breadcrumb-item a {
+    color: #fff;
+    font-weight: 500;
+}
+
+.breadcrumb-item.active {
+    color: #ffc107;
+}
+
+/* --- About Section Styling --- */
+.about-section {
+    background-color: #fff;
+}
+
+.about-img-box {
+    position: relative;
+}
+
+/* The badge that overlaps the image */
+.experience-badge {
+    position: absolute;
+    bottom: 30px;
+    right: -20px;
+    background-color: #ffc107;
+    color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    min-width: 180px;
+    z-index: 2; 
+    border: 5px solid #fff;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.experience-badge .display-4 {
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0;
+}
+
+.experience-badge span {
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* Feature List in About */
+.about-feature-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 25px;
+}
+
+.about-feature-icon {
+    flex-shrink: 0;
+    width: 60px;
+    height: 60px;
+    background-color: rgba(255, 193, 7, 0.15); /* Light yellow bg */
+    color: #ffc107;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-right: 20px;
+}
+
+.about-feature-content h5 {
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+}
+
+.section-subtitle {
+    color: #ffc107;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* --- Footer Styling --- */
+footer {
+    background-color: #1a1a1a;
+}
+
+.hover-warning:hover {
+    color: #ffc107 !important;
+}
+
+hr {
+    background-color: #7c4dff; 
+    height: 1px;
+    border: none;
+    opacity: 0.2;
+}
+
+/* --- Page Header (About Page) --- */
+.page-header-bg {
+    /* Using an online placeholder that looks like specific road/driving context */
+    background-image: url('https://html.awaikenthemes.com/autoguru/images/page-header-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.header-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* Darkens the image so text pops */
+    z-index: 0;
+}
+
+/* Ensure text sits on top of overlay */
+.page-header-bg .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* --- Team Card Hover Effect --- */
+.team-card {
+    transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-10px);
+}
